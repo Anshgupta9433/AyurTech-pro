@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Updated Title to include your name -->
+    <title>Ansh Gupta | AyurTech Pro - System Diagrams</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #059669, #064e3b);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+        }
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        .header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .diagrams-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        .diagram-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+        .diagram-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        .diagram-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #059669, #10b981);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+        }
+        .diagram-card h3 {
+            color: #059669;
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        .diagram-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+        .view-btn {
+            background: linear-gradient(135deg, #059669, #047857);
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .view-btn:hover {
+            background: linear-gradient(135deg, #065f46, #064e3b);
+            transform: scale(1.05);
+        }
+        .features {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-top: 40px;
+        }
+        .features h2 {
+            color: #059669;
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2rem;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .feature-item {
+            padding: 20px;
+            background: #f0fdf4;
+            border-radius: 10px;
+            border-left: 4px solid #059669;
+        }
+        .feature-item h4 {
+            color: #064e3b;
+            margin-bottom: 10px;
+        }
+        .feature-item p {
+            color: #4b5563;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+        /* Footer styling for your name */
+        .footer {
+            text-align: center;
+            color: white;
+            margin-top: 40px;
+            padding-bottom: 20px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🌿 AyurRecommend Pro</h1>
+            <p>System Architecture & Design Diagrams</p>
+        </div>
+
+        <div class="diagrams-grid">
+            <div class="diagram-card">
+                <div class="diagram-icon">📊</div>
+                <h3>Sequence Diagram</h3>
+                <p>Shows the interaction flow between user, frontend, AI engine, database, and profile system during symptom analysis and medicine recommendation process.</p>
+                <a href="sequence-diagram.html" class="view-btn">View Diagram</a>
+            </div>
+
+            <div class="diagram-card">
+                <div class="diagram-icon">👥</div>
+                <h3>Use Case Diagram</h3>
+                <p>Illustrates all the functional requirements and interactions between different actors (Patient, Doctor, Admin) and the system use cases.</p>
+                <a href="usecase-diagram.html" class="view-btn">View Diagram</a>
+            </div>
+
+            <div class="diagram-card">
+                <div class="diagram-icon">🔄</div>
+                <h3>Data Flow Diagram</h3>
+                <p>Demonstrates how data flows through the system, showing processes, data stores, external entities, and the movement of information.</p>
+                <a href="dataflow-diagram.html" class="view-btn">View Diagram</a>
+            </div>
+        </div>
+
+        <div class="features">
+            <h2>System Features Covered</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <h4>🤖 AI-Powered Analysis</h4>
+                    <p>Advanced symptom analysis using machine learning algorithms to provide accurate Ayurvedic medicine recommendations.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>👤 User Profile Management</h4>
+                    <p>Comprehensive user registration, profile creation, and Prakriti assessment for personalized healthcare.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>🔒 Age Verification System</h4>
+                    <p>Built-in age restrictions for certain medicines to ensure safe and appropriate recommendations.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>📱 TeleMedicine Integration</h4>
+                    <p>Video consultation capabilities with certified Ayurvedic practitioners for remote healthcare.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>📊 Health Tracking</h4>
+                    <p>Continuous monitoring and tracking of health metrics with detailed reporting and analytics.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>💊 Medicine Database</h4>
+                    <p>Comprehensive database of Ayurvedic medicines with detailed information and search capabilities.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>📈 Report Generation</h4>
+                    <p>Automated generation of health reports and progress tracking for better healthcare management.</p>
+                </div>
+                <div class="feature-item">
+                    <h4>🏥 Admin Management</h4>
+                    <p>Administrative controls for managing users, updating medicine database, and system maintenance.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            Developed by Ansh Gupta &copy; 2026 | 
+            <a href="https://www.linkedin.com/in/ansh-gupta-6050a327b" target="Linkedin">
+                LinkedIn Profile 🔗
+            </a>
+        </div>
+    </div>
+</body>
+</html>

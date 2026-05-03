@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sequence Diagram - AyurRecommend Pro</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f5f5f5;
+        }
+        .diagram-container {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .title {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #059669;
+        }
+        .sequence-diagram {
+            width: 100%;
+            height: 600px;
+        }
+        .actor {
+            fill: #3B82F6;
+            stroke: #1E40AF;
+            stroke-width: 2;
+        }
+        .lifeline {
+            stroke: #6B7280;
+            stroke-width: 2;
+            stroke-dasharray: 5,5;
+        }
+        .message {
+            stroke: #059669;
+            stroke-width: 2;
+            marker-end: url(#arrowhead);
+        }
+        .message-text {
+            font-size: 12px;
+            fill: #374151;
+        }
+        .activation {
+            fill: #FEF3C7;
+            stroke: #F59E0B;
+            stroke-width: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="diagram-container">
+        <div class="title">Sequence Diagram - AI Symptom Analysis Flow</div>
+        <svg class="sequence-diagram" viewBox="0 0 1000 500">
+            <defs>
+                <marker id="arrowhead" markerWidth="10" markerHeight="7" 
+                        refX="9" refY="3.5" orient="auto">
+                    <polygon points="0 0, 10 3.5, 0 7" fill="#059669" />
+                </marker>
+            </defs>
+            
+            <!-- Actors -->
+            <rect x="50" y="20" width="80" height="40" class="actor" rx="5"/>
+            <text x="90" y="45" text-anchor="middle" fill="white" font-weight="bold">User</text>
+            
+            <rect x="200" y="20" width="100" height="40" class="actor" rx="5"/>
+            <text x="250" y="45" text-anchor="middle" fill="white" font-weight="bold">Frontend</text>
+            
+            <rect x="380" y="20" width="120" height="40" class="actor" rx="5"/>
+            <text x="440" y="45" text-anchor="middle" fill="white" font-weight="bold">AI Engine</text>
+            
+            <rect x="580" y="20" width="100" height="40" class="actor" rx="5"/>
+            <text x="630" y="45" text-anchor="middle" fill="white" font-weight="bold">Database</text>
+            
+            <rect x="760" y="20" width="120" height="40" class="actor" rx="5"/>
+            <text x="820" y="45" text-anchor="middle" fill="white" font-weight="bold">Profile System</text>
+            
+            <!-- Lifelines -->
+            <line x1="90" y1="60" x2="90" y2="450" class="lifeline"/>
+            <line x1="250" y1="60" x2="250" y2="450" class="lifeline"/>
+            <line x1="440" y1="60" x2="440" y2="450" class="lifeline"/>
+            <line x1="630" y1="60" x2="630" y2="450" class="lifeline"/>
+            <line x1="820" y1="60" x2="820" y2="450" class="lifeline"/>
+            
+            <!-- Messages -->
+            <line x1="90" y1="80" x2="250" y2="80" class="message"/>
+            <text x="170" y="75" class="message-text">1. Select Symptoms</text>
+            
+            <line x1="90" y1="100" x2="250" y2="100" class="message"/>
+            <text x="170" y="95" class="message-text">2. Set Severity</text>
+            
+            <line x1="250" y1="120" x2="820" y2="120" class="message"/>
+            <text x="535" y="115" class="message-text">3. Get User Profile & Age</text>
+            
+            <line x1="820" y1="140" x2="250" y2="140" class="message"/>
+            <text x="535" y="135" class="message-text">4. Return Profile Data</text>
+            
+            <line x1="250" y1="160" x2="440" y2="160" class="message"/>
+            <text x="345" y="155" class="message-text">5. Analyze Symptoms</text>
+            
+            <rect x="435" y="170" width="10" height="80" class="activation"/>
+            
+            <line x1="440" y1="180" x2="630" y2="180" class="message"/>
+            <text x="535" y="175" class="message-text">6. Query Medicines</text>
+            
+            <line x1="630" y1="200" x2="440" y2="200" class="message"/>
+            <text x="535" y="195" class="message-text">7. Return Medicine Data</text>
+            
+            <line x1="440" y1="220" x2="820" y2="220" class="message"/>
+            <text x="630" y="215" class="message-text">8. Check Age Restrictions</text>
+            
+            <line x1="820" y1="240" x2="440" y2="240" class="message"/>
+            <text x="630" y="235" class="message-text">9. Return Filtered Results</text>
+            
+            <line x1="440" y1="270" x2="250" y2="270" class="message"/>
+            <text x="345" y="265" class="message-text">10. Return Recommendations</text>
+            
+            <line x1="250" y1="290" x2="90" y2="290" class="message"/>
+            <text x="170" y="285" class="message-text">11. Display Results</text>
+            
+            <line x1="90" y1="310" x2="250" y2="310" class="message"/>
+            <text x="170" y="305" class="message-text">12. Select Medicine</text>
+            
+            <line x1="250" y1="330" x2="630" y2="330" class="message"/>
+            <text x="440" y="325" class="message-text">13. Get Detailed Info</text>
+            
+            <line x1="630" y1="350" x2="250" y2="350" class="message"/>
+            <text x="440" y="345" class="message-text">14. Return Medicine Details</text>
+            
+            <line x1="250" y1="370" x2="90" y2="370" class="message"/>
+            <text x="170" y="365" class="message-text">15. Show Medicine Card</text>
+            
+            <!-- Activation boxes -->
+            <rect x="245" y="80" width="10" height="300" class="activation"/>
+            <rect x="625" y="180" width="10" height="180" class="activation"/>
+            <rect x="815" y="120" width="10" height="130" class="activation"/>
+        </svg>
+    </div>
+</body>
+</html>
